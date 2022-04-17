@@ -33,16 +33,10 @@
 |분류|예제|설명|
 |:--|:--|:--|
 |HTML|news.html 'camelCase.html' 로 사용|
-||inc_camelCase.html Include 파일|
+|HTML|inc_camelCase.html Include 파일|
 |CSS|news.css|'camelCase.css'로 사용한다.|
-news_e.css 모바일 예외 대응시 ‘모바일 CSS 파일 분기 규칙’에 따
-라 사용한다.
-Folder p_yymmdd_프로젝트이름 신규 프로젝트 작업 시 사용
-s_yymmdd_서스테이닝이름 서스테이닝 작업 시 사용
-img, css, js image, css, javascript 폴더 사용
-p_yymmdd_프로젝트명\메뉴명 HTML 파일의 폴더 분류가 필요한 경우 사용
-tmp_ 임시파일의 폴더 분류가 필요한 경우 사용(QP 예외규
-칙)
+|Folder|myproject|'영문소문자.css'로 사용한다.|
+|Folder|img, css, js|image, css, javascript 폴더 사용|
 # 3. html
 ## 1) 기본 규칙
 - 테이블은 수정이 어려우므로 사용하지 않는다.
