@@ -32,8 +32,8 @@
 ## 3) 파일, 폴더
 |분류|예제|설명|
 |:--|:--|:--|
-|HTML|news.html 'camelCase.html' 로 사용|
-|HTML|inc_camelCase.html Include 파일|
+|HTML|news.html|'camelCase.html' 로 사용|
+|HTML|inc_camelCase.html|Include 파일|
 |CSS|news.css|'camelCase.css'로 사용한다.|
 |Folder|myproject|'영문소문자.css'로 사용한다.|
 |Folder|img, css, js|image, css, javascript 폴더 사용|
