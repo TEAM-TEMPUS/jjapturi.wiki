@@ -40,7 +40,7 @@
 ![네비게이션](https://user-images.githubusercontent.com/101657055/163337712-8f6cf5aa-75f5-4432-aca0-598cf884b3c2.jpg)
 ## 상품 수정페이지
 ![상품수정페이지](https://user-images.githubusercontent.com/101657055/163337694-468cdfe2-fcef-43cc-95cc-1625d3143ca7.jpg)
-# 기타(회원등급/버튼상태)
+## 기타(회원등급/버튼상태)
 ![기타](https://user-images.githubusercontent.com/101657055/163337716-0c3e832b-6c08-4ffa-963f-80c7b4c08688.jpg)
 # 2. 네이밍 규칙
 ## 1) 기본 규칙
