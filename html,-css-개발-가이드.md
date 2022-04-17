@@ -168,7 +168,7 @@ a {
 - body font : Noto Sans KR `<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">`
 - font color : main color(#4751FD)
 - font size, color : [TimeMarket-guide.pdf](https://drive.google.com/file/d/1baEH1OqgDvDcyAWvjBSgvMCXXTpBw_pv/view?usp=sharing)
-# 3) z-index
+## 3) z-index
 - z-index 속성의 속성 값의 범위는 최소 10, 최고 1000이며, 10 단위로 증감한다. 단, 10 단위 사이의 예외
 - 변수가 발생하면 1 단위 값을 지정할 수 있다.
 - 다음은 기본 가이드로, 각 서비스의 z-index값은 상황에 맞게 선택적으로 선언한다.
