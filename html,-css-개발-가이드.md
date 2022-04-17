@@ -62,12 +62,12 @@
 ```
 |의미 요소|설명|
 |:--:|:--|
-|<header>|HTML 문서나 섹션(section) 부분에 대한 헤더(header)를 정의함.|
-|<nav>|HTML 문서의 탐색 링크를 정의함.|
-|<section>|HTML 문서에서 섹션(section) 부분을 정의함.|
-|<article>|HTML 문서에서 독립적인 하나의 글(article) 부분을 정의함.|
-|<aside>|HTML 문서에서 페이지 부분 이외의 콘텐츠(content)를 정의함.|
-|<footer>|HTML 문서나 섹션(section) 부분에 대한 푸터(footer)를 정의함.|
+|`<header>`|HTML 문서나 섹션(section) 부분에 대한 헤더(header)를 정의함.|
+|`<nav>`|HTML 문서의 탐색 링크를 정의함.|
+|`<section>`|HTML 문서에서 섹션(section) 부분을 정의함.|
+|`<article>`|HTML 문서에서 독립적인 하나의 글(article) 부분을 정의함.|
+|`<aside>`|HTML 문서에서 페이지 부분 이외의 콘텐츠(content)를 정의함.|
+|`<footer>`|HTML 문서나 섹션(section) 부분에 대한 푸터(footer)를 정의함.|
 # 4. css
 ## 1) 기본 규칙
 ## 2) 폰트
