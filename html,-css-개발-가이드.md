@@ -46,13 +46,13 @@
 ## 1) 기본 규칙
 - 레이아웃, 폼을 제외하고는 가급적 id를 사용하지 않는다.
 ## 2) 클래스명
-BEM(Block, Element, Modifier)을 사용한다. 
+- BEM(Block, Element, Modifier)을 사용한다. 
 ```css
 .header__navigation--navi-text {
   color: red;
 }
 ```
-위 코드에서 header는 Block, naviagtion은 Element, navi-text는 Modifier가 된다. 자세한 내용은 [해당 페이지](https://nykim.work/15)을 참고한다.
+- 위 코드에서 header는 Block, naviagtion은 Element, navi-text는 Modifier가 된다. 자세한 내용은 [해당 페이지](https://nykim.work/15)을 참고한다.
 ## 3) 파일, 폴더
 |분류|예제|설명|
 |:--|:--|:--|
@@ -169,7 +169,7 @@ a {
 - font color : main color(#4751FD)
 - font size, color : [TimeMarket-guide.pdf](https://drive.google.com/file/d/1baEH1OqgDvDcyAWvjBSgvMCXXTpBw_pv/view?usp=sharing)
 # 3) z-index
-z-index 속성의 속성 값의 범위는 최소 10, 최고 1000이며, 10 단위로 증감한다. 단, 10 단위 사이의 예외
-변수가 발생하면 1 단위 값을 지정할 수 있다.
-다음은 기본 가이드로, 각 서비스의 z-index값은 상황에 맞게 선택적으로 선언한다.
+- z-index 속성의 속성 값의 범위는 최소 10, 최고 1000이며, 10 단위로 증감한다. 단, 10 단위 사이의 예외
+- 변수가 발생하면 1 단위 값을 지정할 수 있다.
+- 다음은 기본 가이드로, 각 서비스의 z-index값은 상황에 맞게 선택적으로 선언한다.
 ![image](https://user-images.githubusercontent.com/87891581/163697113-0eed370c-f561-4cbc-919d-178e97886dcb.png)
