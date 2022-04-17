@@ -11,6 +11,37 @@
 
 ---
 # 1. UI 디자인
+## 상대 프로필(모달)
+![상대프로필정보(모달)](https://user-images.githubusercontent.com/101657055/163337723-0d32c89e-d3f3-495a-9ed0-a655872a1bca.jpg)
+## 예약 확인(모달)
+![예약확인(모달)](https://user-images.githubusercontent.com/101657055/163337727-cc5f0c27-8967-4bf1-9175-b4ccea88bfd1.jpg)
+## 마이 페이지
+![마이페이지](https://user-images.githubusercontent.com/101657055/163337702-eb03c613-a74e-4938-b836-b2b2bfa6babe.jpg)
+## 회원 가입
+![회원가입](https://user-images.githubusercontent.com/101657055/163337730-99a2f179-e457-4378-a881-af3f6a62c155.jpg)
+## 회원 정보 변경
+![회원정보수정](https://user-images.githubusercontent.com/101657055/163337722-0a7e655c-409f-4d79-8602-ec6c980316da.jpg)
+## 로그인
+![로그인](https://user-images.githubusercontent.com/101657055/163337735-e6670d04-b6b2-4311-ab84-8ce128faeabb.jpg)
+## 메인 페이지
+![메인페이지-final](https://user-images.githubusercontent.com/101657055/163669272-1db0061b-082f-44d3-8d82-f9f38ad440b0.jpg)
+## 상품 등록하기
+![상품등록페이지](https://user-images.githubusercontent.com/101657055/163337703-945e002b-f4bd-4448-8620-aff53782d376.jpg)
+## 상세 페이지
+![상품상세페이지(판매)](https://user-images.githubusercontent.com/101657055/163337706-001e0a7a-00a8-4dd3-8dc9-bc0e7db002b9.jpg)
+![상품상세페이지(구매)](https://user-images.githubusercontent.com/101657055/163337708-9e0fc4eb-cf0c-42cd-82df-ab98c75c1fe2.jpg)
+## 상품 목록
+![카테고리-상품목록(판매)](https://user-images.githubusercontent.com/101657055/163337710-92ee0867-f881-4e1b-9919-d09204cc5794.jpg)
+![카테고리-상품목록(구매)](https://user-images.githubusercontent.com/101657055/163337711-088a2d1d-93ba-45d0-89d1-3122b184b60e.jpg)
+##  판매/구매 내역
+![구매내역](https://user-images.githubusercontent.com/101657055/163337686-a9197ae8-63bb-419c-afdf-6c327f6442a9.jpg)
+![판매내역](https://user-images.githubusercontent.com/101657055/163337698-7faed7f6-b6ef-4a55-a870-153b50836a06.jpg)
+## 네비게이션
+![네비게이션](https://user-images.githubusercontent.com/101657055/163337712-8f6cf5aa-75f5-4432-aca0-598cf884b3c2.jpg)
+## 상품 수정페이지
+![상품수정페이지](https://user-images.githubusercontent.com/101657055/163337694-468cdfe2-fcef-43cc-95cc-1625d3143ca7.jpg)
+# 기타(회원등급/버튼상태)
+![기타](https://user-images.githubusercontent.com/101657055/163337716-0c3e832b-6c08-4ffa-963f-80c7b4c08688.jpg)
 # 2. 네이밍 규칙
 ## 1) 기본 규칙
 - 레이아웃, 폼을 제외하고는 가급적 id를 사용하지 않는다.
