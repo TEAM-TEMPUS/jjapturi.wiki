@@ -24,7 +24,51 @@
 ## 3) 파일, 폴더
 # 3. html
 ## 1) 기본 규칙
+- 테이블은 수정이 어려우므로 사용하지 않는다.
 ## 2) 레이아웃
+``` html
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>메뉴 : 브랜드명 서비스</title>
+    <link rel="stylesheet" type="text/css" href="sevice_name.css" />
+  </head>
+  <body>
+    <div id="wrap">
+      <header>
+      </header>
+      <!-- container -->
+      <div id="container">
+        <main>
+          <article></article>
+        </main>
+
+        <section>
+          <article></article>
+        </section>
+
+        <aside></aside>
+      </div>
+      <!-- //container -->
+      <!-- footer -->
+      <footer></footer>
+      <!-- //footer -->
+    </div>
+  </body>
+</html>
+
+|의미 요소|설명|
+|:--:|:--:|
+|<header>|HTML 문서나 섹션(section) 부분에 대한 헤더(header)를 정의함.|
+|<nav>|HTML 문서의 탐색 링크를 정의함.|
+|<section>|HTML 문서에서 섹션(section) 부분을 정의함.|
+|<article>|HTML 문서에서 독립적인 하나의 글(article) 부분을 정의함.|
+|<aside>|HTML 문서에서 페이지 부분 이외의 콘텐츠(content)를 정의함.|
+|<footer>|HTML 문서나 섹션(section) 부분에 대한 푸터(footer)를 정의함.|
+```
 # 4. css
 ## 1) 기본 규칙
 ## 2) 폰트
