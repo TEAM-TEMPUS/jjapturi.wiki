@@ -80,7 +80,7 @@ BEM(Block, Element, Modifier)을 사용한다.
 # 4. css
 ## 1) 기본 규칙
 - 초기 지정된 마진, 글씨 굵기 등을 모두 초기화 한 상태에서 진행한다.
-**reset.css**
+- reset.css
 ```css
 html,
 body,
