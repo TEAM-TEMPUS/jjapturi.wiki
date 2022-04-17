@@ -26,6 +26,7 @@
 ## 1) 기본 규칙
 - 테이블은 수정이 어려우므로 사용하지 않는다.
 ## 2) 레이아웃
+![image](https://user-images.githubusercontent.com/87891581/163696726-c4a70c25-138b-4b56-8293-0ce233eaa796.png)
 ``` html
 <!DOCTYPE html>
 <html lang="ko">
