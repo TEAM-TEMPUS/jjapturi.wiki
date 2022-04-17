@@ -21,7 +21,7 @@ BEM(Block, Element, Modifier)을 사용한다.
   color: red;
 }
 ```
-위 코드에서 header는 Block, naviagtion은 Element, navi-text는 Modifier가 된다. 자세한 내용은 [bem 방식](https://nykim.work/15)을 참고한다.
+위 코드에서 header는 Block, naviagtion은 Element, navi-text는 Modifier가 된다. 자세한 내용은 [해당 페이지](https://nykim.work/15)을 참고한다.
 ## 3) 파일, 폴더
 |분류|예제|설명|
 |:--|:--|:--|
