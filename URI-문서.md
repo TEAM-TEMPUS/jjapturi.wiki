@@ -7,6 +7,7 @@
   - [REST API Reference](https://github.com/BoB10-SEDR/Server/wiki/REST-API-Reference)
   - [Boost-course Full-Stack Web Developer public Api](http://49.236.147.192:9090/swagger-ui.html#/%EC%98%88%EC%95%BD_API)
   - [인프런 HTTP 강의](https://www.inflearn.com/course/http-%EC%9B%B9-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC)
+  - [URI 문서 ver.2](https://github.com/JunYoung-C/myproject1/wiki/URI-%EB%AC%B8%EC%84%9C-ver.2)
 # 목차
 ## 메인
 |Method|URI|Description|type|
