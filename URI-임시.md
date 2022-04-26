@@ -13,12 +13,12 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|nickname|String|query|-|
-|id|String|query|로그인 아이디|
-|password|String|query|-|
-|address|String|query|-|
-|email|String|query|-|
-|phoneNumber|String|query|-|
+|nickname|String|form|-|
+|id|String|form|로그인 아이디|
+|password|String|form|-|
+|address|String|form|-|
+|email|String|form|-|
+|phoneNumber|String|form|-|
 ### Responses
 #### 200 OK
 
@@ -27,12 +27,12 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|nickname|String|query|-|
-|id|String|query|로그인 아이디. 로그인한 회원이 맞는지 확인하는 용도.|
-|password|String|query|-|
-|address|String|query|-|
-|email|String|query|-|
-|phoneNumber|String|query|-|
+|nickname|String|form|-|
+|id|String|form|로그인 아이디. 로그인한 회원이 맞는지 확인하는 용도.|
+|password|String|form|-|
+|address|String|form|-|
+|email|String|form|-|
+|phoneNumber|String|form|-|
 
 ### Responses
 #### 200 OK
@@ -47,12 +47,12 @@
 #### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|nickname|String|query|-|
-|id|String|query|로그인 아이디|
-|password|String|query|-|
-|address|String|query|-|
-|email|String|query|-|
-|phoneNumber|String|query|-|
+|nickname|String|body|-|
+|id|String|body|로그인 아이디|
+|password|String|body|-|
+|address|String|body|-|
+|email|String|body|-|
+|phoneNumber|String|body|-|
 ```json
 {
   "nickname": "JunYoungC",
