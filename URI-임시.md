@@ -2,9 +2,9 @@
 ## 회원
 |Method|URI|Description|
 |:--|:--|:--|
-|POST|crud/members/registration.jsp|[회원 등록](#회원-등록)|
-|POST|crud/members/edit.jsp|[회원 수정](#회원-수정)|
-|GET|crud/members/inquery.jsp|[회원 조회](#회원-조회)|
+|POST|/crud/members/registration.jsp|[회원 등록](#회원-등록)|
+|POST|/crud/members/edit.jsp|[회원 수정](#회원-수정)|
+|GET|/crud/members/inquery.jsp|[회원 조회](#회원-조회)|
 ---
 # Description
 
