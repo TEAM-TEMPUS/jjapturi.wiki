@@ -2,7 +2,9 @@
 ## 회원
 |Method|URI|Description|
 |:--|:--|:--|
-|GET|/members|[회원 목록 검색](#회원-목록-검색)|
+|POST|/registerMember.jsp|[회원 등록](#회원-등록)|
+|POST|/modifyMember.jsp|[회원 수정](#회원-수정)|
+|GET|/MemberInquery.jsp|[회원 조회](#회원-조회)|
 
 ---
 # Description
