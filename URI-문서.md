@@ -22,6 +22,12 @@
 |POST|/crud/products/edit.jsp|[상품 수정](#상품-수정)|
 |POST|/crud/products/deletion.jsp|[상품 삭제](#상품-삭제)|
 |POST|/crud/products/stateChange.jsp|[상픔 상태 변경](#상품-상태-변경)|
+## 댓글
+|Method|URI|Description
+|:--|:--|:--|
+|POST|/crud/comments/registraion.jsp|[댓글 등록](#댓글-등록)|		
+|POST|/crud/comments/edit.jsp|[댓글 등록](#댓글-수정)|
+|POST|/crud/comments/deletion.jsp|[댓글 등록](#댓글-삭제)|	
 ---
 # Description
 ## 회원 등록
@@ -135,14 +141,7 @@
 
 ### Responses
 #### 200 OK
-
-
-## 댓글
-|Method|URI|Description
-|:--|:--|:--|
-|POST|/crud/comments/registraion.jsp|[댓글 등록](#댓글-등록)|		
-|POST|/crud/comments/edit.jsp|[댓글 등록](#댓글-수정)|
-|POST|/crud/comments/deletion.jsp|[댓글 등록](#댓글-삭제)|		
+	
 ---
 # Description
 ##댓글 등록	
