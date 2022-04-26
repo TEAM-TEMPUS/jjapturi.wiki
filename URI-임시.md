@@ -1,0 +1,37 @@
+# 목차
+## 회원
+|Method|URI|Description|
+|:--|:--|:--|
+|GET|/members|[회원 목록 검색](#회원-목록-검색)|
+
+---
+# Description
+
+## 회원 목록 검색
+- `GET /members`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|nickname|String|query|별명에 nickname을 포함하는 회원 검색|
+### Responses
+#### 200 OK
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|member.memberId|Long|body|회원 고유 번호|
+|member.name|String|body|회원 이름|
+|member.nickname|String|body|회원 별명|
+|member.imagePath|String|body|프로필 사진 경로|
+|count|Long|body|회원 인원 수. 최대 50명|
+```json
+{
+  "members": [
+    {
+      "memberId": 0,
+      "name": "준영",
+      "nickname": "junjun",
+      "imagePath": "/image/a01.png"
+    }
+  ],
+  "count": 50
+}
+```
