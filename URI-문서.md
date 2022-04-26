@@ -15,6 +15,13 @@
 |POST|/crud/members/registration.jsp|[회원 등록](#회원-등록)|
 |POST|/crud/members/edit.jsp|[회원 수정](#회원-수정)|
 |GET|/crud/members/inquery.jsp|[회원 조회](#회원-조회)|
+## 상품
+|Method|URI|Description|
+|:--|:--|:--|
+|POST|/crud/products/registration.jsp|[상품 등록](#상품-등록)|
+|POST|/crud/products/edit.jsp|[상품 수정](#상품-수정)|
+|POST|/crud/products/deletion.jsp|[상품 삭제](#상품-삭제)|
+|POST|/crud/products/stateChange.jsp|[상픔 상태 변경](#상품-상태-변경)|
 ---
 # Description
 ## 회원 등록
@@ -74,5 +81,57 @@
   "phoneNumber": "010-1111-2222"
 }
 ```
+## 상품 등록
+- `POST /crud/products/registration.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|storeImgName|String|form|이미지-업로드|
+|title|String|form|-|
+|category|String|form|-|
+|tradingPlace|String|form|-|
+|startDate|Date|form|-|
+|endDate|Date|form|-|
+|price|Int|form|-|
+|description|String|form|-|
 
+### Responses
+#### 200 OK
 
+## 상품 수정
+- `POST /crud/products/edit.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|storeImgName|String|form|이미지-수정|
+|title|String|form|-|
+|category|String|form|-|
+|tradingPlace|String|form|-|
+|startDate|Date|form|-|
+|endDate|Date|form|-|
+|price|Int|form|-|
+|description|String|form|-|
+
+### Responses
+#### 200 OK
+
+## 상품 삭제
+- `POST /crud/products/deletion.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|productId|Long|form|상품-고유-번호|
+
+### Responses
+#### 200 OK
+
+## 상품 상태 변경
+- `POST /crud/products/stateChange.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|productId|Long|form|상품-고유-번호|
+|tradingStatus|String|form|거래-상태-변경-가능|
+
+### Responses
+#### 200 OK
