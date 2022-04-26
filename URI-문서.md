@@ -10,9 +10,9 @@
   - [URI 문서 ver.2](https://github.com/JunYoung-C/myproject1/wiki/URI-%EB%AC%B8%EC%84%9C-ver.2)
 # 목차
 ## 회원
-|Method|URI|Description|type|
-|:--|:--|:--|:--|
-|GET|/members|[회원 목록 검색](#회원-목록-검색)|api|
+|Method|URI|Description|
+|:--|:--|:--|
+|GET|/members|[회원 목록 검색](#회원-목록-검색)|
 
 ---
 # Description
