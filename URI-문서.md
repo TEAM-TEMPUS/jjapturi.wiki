@@ -147,8 +147,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|commentId|long|form|댓글 고유 번호|
-|productId|long|form|상품 고유 번호|
+|commentId|Long|form|댓글 고유 번호|
+|productId|Long|form|상품 고유 번호|
 |text|String|form|상품 문의 내용|
 
 ### Responses
@@ -159,8 +159,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|commentId|long|form|댓글 고유 번호|
-|productId|long|form|상품 고유 번호|
+|commentId|Long|form|댓글 고유 번호|
+|productId|Long|form|상품 고유 번호|
 |text|String|form|상품 문의 내용|
 
 ### Responses
@@ -171,7 +171,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|commentId|long|form|댓글 고유 번호|
+|commentId|Long|form|댓글 고유 번호|
 
 ### Responses
 #### 200 OK
