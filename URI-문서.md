@@ -86,7 +86,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|storeImgName|String|form|이미지-업로드|
+|storeImgName|String|form|이미지 업로드|
 |title|String|form|-|
 |category|String|form|-|
 |tradingPlace|String|form|-|
@@ -103,7 +103,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|storeImgName|String|form|이미지-수정|
+|storeImgName|String|form|이미지 수정|
 |title|String|form|-|
 |category|String|form|-|
 |tradingPlace|String|form|-|
@@ -120,7 +120,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|productId|Long|form|상품-고유-번호|
+|productId|Long|form|상품 고유 번호|
 
 ### Responses
 #### 200 OK
@@ -130,8 +130,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|productId|Long|form|상품-고유-번호|
-|tradingStatus|String|form|거래-상태-변경-가능|
+|productId|Long|form|상품 고유 번호|
+|tradingStatus|String|form|거래 상태 변경 가능|
 
 ### Responses
 #### 200 OK
