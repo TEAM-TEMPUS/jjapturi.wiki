@@ -135,3 +135,46 @@
 
 ### Responses
 #### 200 OK
+
+```
+## 댓글
+|Method|URI|Description
+|:--|:--|:--|
+|POST|/crud/comments/registraion.jsp|[댓글 등록](#댓글-등록)|		
+|POST|/crud/comments/edit.jsp|[댓글 등록](#댓글-수정)|
+|POST|/crud/comments/deletion.jsp|[댓글 등록](#댓글-삭제)|		
+---
+# Description
+##댓글 등록	
+- `POST	/crud/comments/registraion.jsp`	
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|commentId|long|form|댓글 고유 번호|
+|productId|long|form|상품 고유 번호|
+|text|String|form|상품 문의 내용|
+
+### Responses
+#### 200 OK
+
+## 댓글 수정
+- `POST	/crud/comments/edit.jsp`	
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|commentId|long|form|댓글 고유 번호|
+|productId|long|form|상품 고유 번호|
+|text|String|form|상품 문의 내용|
+
+### Responses
+#### 200 OK
+
+## 댓글 삭제
+- `POST	 /crud/comments/deletion.jsp`	
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|commentId|long|form|댓글 고유 번호|
+
+### Responses
+#### 200 OK
