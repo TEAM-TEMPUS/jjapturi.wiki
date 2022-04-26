@@ -14,7 +14,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |nickname|String|query|-|
-|id|Long|query|-|
+|id|String|query|로그인 아이디|
 |password|String|query|-|
 |address|String|query|-|
 |email|String|query|-|
@@ -27,55 +27,39 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|nickname|String|query|별명에 nickname을 포함하는 회원 검색|
+|nickname|String|query|-|
+|id|String|query|로그인 아이디. 로그인한 회원이 맞는지 확인하는 용도.|
+|password|String|query|-|
+|address|String|query|-|
+|email|String|query|-|
+|phoneNumber|String|query|-|
+
 ### Responses
 #### 200 OK
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|member.memberId|Long|body|회원 고유 번호|
-|member.name|String|body|회원 이름|
-|member.nickname|String|body|회원 별명|
-|member.imagePath|String|body|프로필 사진 경로|
-|count|Long|body|회원 인원 수. 최대 50명|
-```json
-{
-  "members": [
-    {
-      "memberId": 0,
-      "name": "준영",
-      "nickname": "junjun",
-      "imagePath": "/image/a01.png"
-    }
-  ],
-  "count": 50
-}
-```
 
 ## 회원 조회
-- `POST /crud/members/inquery.jsp`
+- `GET /crud/members/inquery.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|nickname|String|query|별명에 nickname을 포함하는 회원 검색|
+|memberId|Long|query|회원 고유 번호|
 ### Responses
 #### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|member.memberId|Long|body|회원 고유 번호|
-|member.name|String|body|회원 이름|
-|member.nickname|String|body|회원 별명|
-|member.imagePath|String|body|프로필 사진 경로|
-|count|Long|body|회원 인원 수. 최대 50명|
+|nickname|String|query|-|
+|id|String|query|로그인 아이디|
+|password|String|query|-|
+|address|String|query|-|
+|email|String|query|-|
+|phoneNumber|String|query|-|
 ```json
 {
-  "members": [
-    {
-      "memberId": 0,
-      "name": "준영",
-      "nickname": "junjun",
-      "imagePath": "/image/a01.png"
-    }
-  ],
-  "count": 50
+  "nickname": "JunYoungC",
+  "id": "chlwnsdud111",
+  "password": "qwer1234",
+  "address": "서울특별시 강남구 테헤란로",
+  "email": "wnsdud121@naver.com",
+  "phoneNumber": "010-1111-2222"
 }
 ```
