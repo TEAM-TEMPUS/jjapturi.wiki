@@ -136,7 +136,7 @@
 ### Responses
 #### 200 OK
 
-```
+
 ## 댓글
 |Method|URI|Description
 |:--|:--|:--|
