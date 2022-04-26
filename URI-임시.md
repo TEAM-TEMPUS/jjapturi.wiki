@@ -13,15 +13,14 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|nickname|String|query|별명에 nickname을 포함하는 회원 검색|
-|id|String|query|별명에 nickname을 포함하는 회원 검색|
-|password|String|query|별명에 nickname을 포함하는 회원 검색|
-|address|String|query|별명에 nickname을 포함하는 회원 검색|
-|email|String|query|별명에 nickname을 포함하는 회원 검색|
-|phoneNumber|String|query|별명에 nickname을 포함하는 회원 검색|
+|nickname|String|query|-|
+|id|Long|query|-|
+|password|String|query|-|
+|address|String|query|-|
+|email|String|query|-|
+|phoneNumber|String|query|-|
 ### Responses
 #### 200 OK
-
 
 ## 회원 수정
 - `POST /crud/members/edit.jsp`
