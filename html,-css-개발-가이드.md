@@ -17,6 +17,9 @@
 ![상대프로필정보(모달)](https://user-images.githubusercontent.com/101657055/163337723-0d32c89e-d3f3-495a-9ed0-a655872a1bca.jpg)
 ## 예약 확인(모달)
 ![예약확인(모달)](https://user-images.githubusercontent.com/101657055/163337727-cc5f0c27-8967-4bf1-9175-b4ccea88bfd1.jpg)
+## 별점 등록(모달)
+![image](https://user-images.githubusercontent.com/87891581/165258163-816139e5-aaa8-4efd-9535-4f8c0c52a376.png)
+
 ## 마이 페이지
 ![마이페이지](https://user-images.githubusercontent.com/101657055/163337702-eb03c613-a74e-4938-b836-b2b2bfa6babe.jpg)
 ## 회원 가입
