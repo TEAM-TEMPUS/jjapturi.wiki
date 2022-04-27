@@ -22,7 +22,7 @@
 |POST|/crud/products/edit.jsp|[상품 수정](#상품-수정)|
 |POST|/crud/products/deletion.jsp|[상품 삭제](#상품-삭제)|
 |POST|/crud/products/stateChange.jsp|[상픔 상태 변경](#상품-상태-변경)|
-|POST|/crud/products/inquery.jsp|[상품 수정 페이지 조회](#상품-수정 페이지-조회)|
+|POST|/crud/products/inquery.jsp|[상품 수정 페이지 조회](#상품-수정-페이지-조회)|
 ## 댓글
 |Method|URI|Description
 |:--|:--|:--|
