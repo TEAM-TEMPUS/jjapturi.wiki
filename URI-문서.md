@@ -22,12 +22,18 @@
 |POST|/crud/products/edit.jsp|[상품 수정](#상품-수정)|
 |POST|/crud/products/deletion.jsp|[상품 삭제](#상품-삭제)|
 |POST|/crud/products/stateChange.jsp|[상픔 상태 변경](#상품-상태-변경)|
+|POST|/crud/products/inquery.jsp|[상품 수정 페이지 조회](#상품-수정 페이지-조회)|
 ## 댓글
 |Method|URI|Description
 |:--|:--|:--|
 |POST|/crud/comments/registraion.jsp|[댓글 등록](#댓글-등록)|		
 |POST|/crud/comments/edit.jsp|[댓글 수정](#댓글-수정)|
 |POST|/crud/comments/deletion.jsp|[댓글 삭제](#댓글-삭제)|	
+## 거래
+|Method|URI|Description
+|:--|:--|:--|
+|POST|/crud/transactions/grade.jsp|[거래 평점 등록](#거래 평점-등록)|		
+
 ---
 # Description
 ## 회원 등록
@@ -177,3 +183,51 @@
 
 ### Responses
 #### 200 OK
+
+# Description
+## 거래 평점 등록
+- `POST /crud/transactions/grade.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|memberId|Long|form|회원 고유 번호|
+|productId|Long|form|상품 고유 번호|
+|grade|int|form|별의 갯수|
+
+
+### Responses
+#### 200 OK
+
+
+
+## 상품 수정 페이지 조회
+- `GET /crud/products/inquery.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|productId|Long|query|상품 고유 번호|
+
+### Responses
+#### 200 OK
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|uploadimage|String|body|-|
+|title|String|body||
+|catrgory|String|body| 심부름,산책,설치,과외,청소| 
+|tradingPlace|String|body|-|
+|startDate|String|body|-|
+|endDater|String|body|-|
+|price|String|body|-|
+|description|String|body|-|
+```json
+{
+	"uploadimage": "yongki",
+	"title": "방을 청소 하자",
+	"catrgory	": "청소",
+	"tradingPlace": "서울특별시 강남구 ...",
+	"startDate": "2022.04.26",
+	"endDate	": "2022.05.04",
+	"price": "58,000",
+	"description": "아주 편하고 쉽습니다"
+}
+```
