@@ -32,7 +32,7 @@
 ## 거래
 |Method|URI|Description
 |:--|:--|:--|
-|POST|/crud/transactions/grade.jsp|[거래 평점 등록](#거래 평점-등록)|		
+|POST|/crud/transactions/grade.jsp|[거래 평점 등록](#거래-평점-등록)|		
 
 ---
 # Description
