@@ -143,7 +143,7 @@
 #### 200 OK
 	
 ## 댓글 등록	
-- `POST	/crud/comments/registraion.jsp`	
+- `POST	/crud/comments/registration.jsp`	
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
