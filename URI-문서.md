@@ -15,14 +15,14 @@
 |POST|/crud/members/registration.jsp|[회원 등록](#회원-등록)|
 |POST|/crud/members/edit.jsp|[회원 수정](#회원-수정)|
 |GET|/crud/members/inquery.jsp|[회원 조회](#회원-조회)|
-## 상품
+## 서비스
 |Method|URI|Description|
 |:--|:--|:--|
-|POST|/crud/products/registration.jsp|[상품 등록](#상품-등록)|
-|POST|/crud/products/edit.jsp|[상품 수정](#상품-수정)|
-|POST|/crud/products/deletion.jsp|[상품 삭제](#상품-삭제)|
-|POST|/crud/products/stateChange.jsp|[상픔 상태 변경](#상품-상태-변경)|
-|POST|/crud/products/inquery.jsp|[상품 조회 (수정 페이지)](#상품-조회)|
+|POST|/crud/service/registration.jsp|[서비스 등록](#서비스-등록)|
+|POST|/crud/service/edit.jsp|[서비스 수정](#서비스-수정)|
+|POST|/crud/service/deletion.jsp|[서비스 삭제](#서비스-삭제)|
+|POST|/crud/service/stateChange.jsp|[서비스 상태 변경](#서비스-상태-변경)|
+|POST|/crud/service/inquery.jsp|[서비스 조회 (수정 페이지)](#서비스-조회)|
 ## 댓글
 |Method|URI|Description
 |:--|:--|:--|
@@ -93,8 +93,8 @@
   "phoneNumber": "010-1111-2222"
 }
 ```
-## 상품 등록
-- `POST /crud/products/registration.jsp`
+## 서비스 등록
+- `POST /crud/service/registration.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -110,8 +110,8 @@
 ### Responses
 #### 200 OK
 
-## 상품 수정
-- `POST /crud/products/edit.jsp`
+## 서비스 수정
+- `POST /crud/service/edit.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -127,8 +127,8 @@
 ### Responses
 #### 200 OK
 
-## 상품 삭제
-- `POST /crud/products/deletion.jsp`
+## 서비스 삭제
+- `POST /crud/service/deletion.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
@@ -137,12 +137,12 @@
 ### Responses
 #### 200 OK
 
-## 상품 상태 변경
-- `POST /crud/products/stateChange.jsp`
+## 서비스 상태 변경
+- `POST /crud/service/stateChange.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|productId|Long|form|상품 고유 번호|
+|productId|Long|form|서비스 고유 번호|
 |tradingStatus|String|form|거래 상태 변경 가능|
 
 ### Responses
