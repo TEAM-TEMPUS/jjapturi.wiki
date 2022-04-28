@@ -22,7 +22,7 @@
 |POST|/crud/service/edit.jsp|[서비스 수정](#서비스-수정)|
 |POST|/crud/service/deletion.jsp|[서비스 삭제](#서비스-삭제)|
 |POST|/crud/service/stateChange.jsp|[서비스 상태 변경](#서비스-상태-변경)|
-|POST|/crud/service/inquery.jsp|[상품 조회 (수정 페이지)](#상품-조회)|
+|POST|/crud/service/inquery.jsp|[서비스 조회 (수정 페이지)](#서비스-조회)|
 ## 댓글
 |Method|URI|Description
 |:--|:--|:--|
@@ -200,7 +200,7 @@
 
 
 
-## 상품 조회(수정 페이지)
+## 서비스 조회(수정 페이지)
 - `GET /crud/products/inquery.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
