@@ -22,7 +22,7 @@
 |POST|/crud/service/edit.jsp|[서비스 수정](#서비스-수정)|
 |POST|/crud/service/deletion.jsp|[서비스 삭제](#서비스-삭제)|
 |POST|/crud/service/stateChange.jsp|[서비스 상태 변경](#서비스-상태-변경)|
-|POST|/crud/service/inquery.jsp|[서비스 조회 (수정 페이지)](#서비스-조회)|
+|POST|/crud/service/inquery.jsp|[상품 조회 (수정 페이지)](#상품-조회)|
 ## 댓글
 |Method|URI|Description
 |:--|:--|:--|
@@ -101,7 +101,7 @@
 |storeImgName|String|form|이미지 업로드|
 |title|String|form|-|
 |category|String|form|-|
-|tradingPlace|String|form|-|
+|place|String|form|-|
 |startDate|Date|form|-|
 |endDate|Date|form|-|
 |price|Int|form|-|
@@ -118,7 +118,7 @@
 |storeImgName|String|form|이미지 수정|
 |title|String|form|-|
 |category|String|form|-|
-|tradingPlace|String|form|-|
+|place|String|form|-|
 |startDate|Date|form|-|
 |endDate|Date|form|-|
 |price|Int|form|-|
@@ -132,7 +132,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|productId|Long|form|상품 고유 번호|
+|serviceId|Long|form|상품 고유 번호|
 
 ### Responses
 #### 200 OK
@@ -142,8 +142,8 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|productId|Long|form|서비스 고유 번호|
-|tradingStatus|String|form|거래 상태 변경 가능|
+|serviceId|Long|form|서비스 고유 번호|
+|status|String|form|거래 상태 변경 가능|
 
 ### Responses
 #### 200 OK
