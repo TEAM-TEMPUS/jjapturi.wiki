@@ -200,7 +200,7 @@
 
 
 
-## 상품 수정 페이지 조회
+## 상품 조회(수정 페이지)
 - `GET /crud/products/inquery.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
@@ -215,9 +215,9 @@
 |title|String|body||
 |catrgory|String|body| 심부름,산책,설치,과외,청소| 
 |tradingPlace|String|body|-|
-|startDate|String|body|-|
-|endDater|String|body|-|
-|price|String|body|-|
+|startDate|Date|body|-|
+|endDater|Date|body|-|
+|price|int|body|-|
 |description|String|body|-|
 ```json
 {
