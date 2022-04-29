@@ -211,7 +211,7 @@
 #### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|uploadimage|String|body|-|
+|storeImgName|String|body|-|
 |title|String|body||
 |catrgory|String|body| 심부름,산책,설치,과외,청소| 
 |tradingPlace|String|body|-|
@@ -221,7 +221,7 @@
 |description|String|body|-|
 ```json
 {
-	"uploadimage": "yongki",
+	"storeImagName": "yongki",
 	"title": "방을 청소 하자",
 	"catrgory	": "청소",
 	"tradingPlace": "서울특별시 강남구 ...",
