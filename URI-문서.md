@@ -155,8 +155,8 @@
 |:--|:--|:--|:--|
 |memberId |Long|form|회원 고유 번호|
 |commentId|Long|form|댓글 고유 번호|
-|productId|Long|form|상품 고유 번호|
-|text|String|form|상품 문의 내용|
+|serviceId|Long|form|서비스 고유 번호|
+|text|String|form|서비스 문의 내용|
 
 ### Responses
 #### 200 OK
@@ -168,8 +168,8 @@
 |:--|:--|:--|:--|
 |memberId |Long|form|회원 고유 번호|
 |commentId|Long|form|댓글 고유 번호|
-|productId|Long|form|상품 고유 번호|
-|text|String|form|상품 문의 내용|
+|serviceId|Long|form|서비스 고유 번호|
+|text|String|form|서비스 문의 내용|
 
 ### Responses
 #### 200 OK
