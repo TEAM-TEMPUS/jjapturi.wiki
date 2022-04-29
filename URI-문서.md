@@ -191,7 +191,7 @@
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
 |memberId|Long|form|회원 고유 번호|
-|productId|Long|form|상품 고유 번호|
+|serviceId|Long|form|상품 고유 번호|
 |grade|int|form|별의 갯수|
 
 
@@ -201,11 +201,11 @@
 
 
 ## 서비스 조회(수정 페이지)
-- `GET /crud/products/inquery.jsp`
+- `GET /crud/service/inquery.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|productId|Long|query|상품 고유 번호|
+|serviceId|Long|query|상품 고유 번호|
 
 ### Responses
 #### 200 OK
