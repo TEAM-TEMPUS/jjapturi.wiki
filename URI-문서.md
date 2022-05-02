@@ -147,7 +147,53 @@
 
 ### Responses
 #### 200 OK
-	
+
+## 서비스 조회(수정 페이지)
+- `GET /crud/service/inquery.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|serviceId|Long|query|상품 고유 번호|
+
+### Responses
+#### 200 OK
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|storeImgName|List|body|-|
+|title|String|body||
+|catrgory|String|body| 심부름,산책,설치,과외,청소| 
+|tradingPlace|String|body|-|
+|startDate|Date|body|-|
+|endDater|Date|body|-|
+|price|int|body|-|
+|description|String|body|-|
+```json
+{
+	"storeImagName": "yongki",
+	"title": "방을 청소 하자",
+	"catrgory	": "청소",
+	"tradingPlace": "서울특별시 강남구 ...",
+	"startDate": "2022.04.26",
+	"endDate	": "2022.05.04",
+	"price": "58,000",
+	"description": "아주 편하고 쉽습니다"
+}
+```	
+
+# Description
+## 거래 평점 등록
+- `POST /crud/transactions/grade.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|memberId|Long|form|회원 고유 번호|
+|serviceId|Long|form|상품 고유 번호|
+|grade|int|form|별의 갯수|
+
+
+### Responses
+#### 200 OK
+
 ## 댓글 등록	
 - `POST	/crud/comments/registration.jsp`	
 ### Request Parameters
@@ -184,50 +230,3 @@
 ### Responses
 #### 200 OK
 
-# Description
-## 거래 평점 등록
-- `POST /crud/transactions/grade.jsp`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|memberId|Long|form|회원 고유 번호|
-|serviceId|Long|form|상품 고유 번호|
-|grade|int|form|별의 갯수|
-
-
-### Responses
-#### 200 OK
-
-
-
-## 서비스 조회(수정 페이지)
-- `GET /crud/service/inquery.jsp`
-### Request Parameters
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|serviceId|Long|query|상품 고유 번호|
-
-### Responses
-#### 200 OK
-|Name|Type|Param Type|Description|
-|:--|:--|:--|:--|
-|storeImgName|String|body|-|
-|title|String|body||
-|catrgory|String|body| 심부름,산책,설치,과외,청소| 
-|tradingPlace|String|body|-|
-|startDate|Date|body|-|
-|endDater|Date|body|-|
-|price|int|body|-|
-|description|String|body|-|
-```json
-{
-	"storeImagName": "yongki",
-	"title": "방을 청소 하자",
-	"catrgory	": "청소",
-	"tradingPlace": "서울특별시 강남구 ...",
-	"startDate": "2022.04.26",
-	"endDate	": "2022.05.04",
-	"price": "58,000",
-	"description": "아주 편하고 쉽습니다"
-}
-```
