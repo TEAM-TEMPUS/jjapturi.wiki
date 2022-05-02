@@ -234,3 +234,26 @@
 ### Responses
 #### 200 OK
 
+## 댓글 조회
+- `GET /crud/comments/inquery.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|commentId|Long|query|댓글 고유 번호|
+|memberId|Long|query|회원 고유 번호|
+|serviceId|Long|query|서비스 고유 번호|
+
+### Responses
+#### 200 OK
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|text
+|text|String|body|서비스 문의 내용|
+|nickname|String|body|회원 닉네임|
+|store_img_name|String|body|회원 프로필 사진|
+
+```json
+{
+   "text": "서비스 문의합니다",
+  "nickname": "yeonuk",
+  "store_img_name": ["basic-profile_image.png"]
+}
