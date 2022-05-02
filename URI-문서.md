@@ -246,7 +246,7 @@
 ### Responses
 #### 200 OK
 |Name|Type|Param Type|Description|
-|:--|:--|:--|:--|text
+|:--|:--|:--|:--|
 |text|String|body|서비스 문의 내용|
 |nickname|String|body|회원 닉네임|
 |store_img_name|String|body|회원 프로필 사진|
