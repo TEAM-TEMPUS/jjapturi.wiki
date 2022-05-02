@@ -175,10 +175,10 @@
     "test.jpg"
   ]
   "title": "방을 청소 하자",
-  "catrgory	": "청소",
+  "catrgory": "청소",
   "tradingPlace": "서울특별시 강남구 ...",
   "startDate": "2022.04.26",
-  "endDate	": "2022.05.04",
+  "endDate": "2022.05.04",
   "price": "58,000",
   "description": "아주 편하고 쉽습니다"
 }
