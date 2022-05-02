@@ -28,7 +28,8 @@
 |:--|:--|:--|
 |POST|/crud/comments/registraion.jsp|[댓글 등록](#댓글-등록)|		
 |POST|/crud/comments/edit.jsp|[댓글 수정](#댓글-수정)|
-|POST|/crud/comments/deletion.jsp|[댓글 삭제](#댓글-삭제)|	
+|POST|/crud/comments/deletion.jsp|[댓글 삭제](#댓글-삭제)|
+|GET|/crud/comments/inquery.jsp|[댓글 조회](#댓글-조회)|	
 ## 거래
 |Method|URI|Description
 |:--|:--|:--|
