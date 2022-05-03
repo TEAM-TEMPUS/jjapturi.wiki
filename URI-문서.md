@@ -15,6 +15,8 @@
 |POST|/crud/members/registration.jsp|[회원 등록](#회원-등록)|
 |POST|/crud/members/edit.jsp|[회원 수정](#회원-수정)|
 |GET|/crud/members/inquery.jsp|[회원 조회](#회원-조회)|
+|POST|/crud/members/signIn.jsp|[로그인](#로그인)|
+
 ## 서비스
 |Method|URI|Description|
 |:--|:--|:--|
@@ -94,6 +96,16 @@
   "phoneNumber": "010-1111-2222"
 }
 ```
+## 로그인
+- `POST /crud/members/signIn.jsp`
+### Request Parameters
+|Name|Type|Param Type|Description|
+|:--|:--|:--|:--|
+|id|String|form|로그인 아이디|
+|password|String|form|-|
+### Responses
+#### 200 OK
+- 메인 페이지로 이동
 ## 서비스 등록
 - `POST /crud/service/registration.jsp`
 ### Request Parameters
