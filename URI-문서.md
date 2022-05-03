@@ -53,7 +53,7 @@
 
 ### Responses
 #### 200 OK
-
+- 로그인 페이지로 이동
 ## 회원 수정
 - `POST /crud/members/edit.jsp`
 ### Request Parameters
