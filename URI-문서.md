@@ -99,7 +99,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|storeImgName|String|form|이미지 업로드|
+|storeImgNames|String|form|이미지 업로드|
 |title|String|form|-|
 |category|String|form|-|
 |place|String|form|-|
@@ -116,7 +116,7 @@
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|storeImgName|String|form|이미지 수정|
+|storeImgNames|String|form|이미지 수정|
 |title|String|form|-|
 |category|String|form|-|
 |place|String|form|-|
@@ -160,7 +160,7 @@
 #### 200 OK
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|storeImgName|List|body|-|
+|storeImgNames|List|body|-|
 |title|String|body||
 |catrgory|String|body| 심부름,산책,설치,과외,청소| 
 |tradingPlace|String|body|-|
@@ -170,7 +170,7 @@
 |description|String|body|-|
 ```json
 {
-  "storeImgName": [
+  "storeImgNames": [
     "yongki.png",
     "test.jpg"
   ]
