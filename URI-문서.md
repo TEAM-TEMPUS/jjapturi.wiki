@@ -35,7 +35,7 @@
 ## 거래
 |Method|URI|Description
 |:--|:--|:--|
-|POST|/crud/transactions/registration.jsp|[거래 평점 등록](#거래-평점-등록)|		
+|POST|/crud/transactions/edit.jsp|[거래 평점 수정](#거래-평점-수정)|		
 
 ---
 # Description
@@ -197,14 +197,14 @@
 ```	
 
 # Description
-## 거래 평점 등록
-- `POST /crud/transactions/grade.jsp`
+## 거래 평점 수정
+- `POST /crud/transactions/edit.jsp`
 ### Request Parameters
 |Name|Type|Param Type|Description|
 |:--|:--|:--|:--|
-|memberId|Long|form|회원 고유 번호|
-|serviceId|Long|form|상품 고유 번호|
-|grade|int|form|별의 갯수|
+|memberId|Long|api|회원 고유 번호|
+|serviceId|Long|api|상품 고유 번호|
+|grade|int|api|별의 갯수|
 
 
 ### Responses
